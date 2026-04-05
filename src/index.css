@@ -1,0 +1,131 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'helvetica neue';
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.parent {
+  height: 100vh;
+  width: 100%;
+  background: color #b53636;
+  padding: 30px;
+   gap:30px;
+   display: flex;
+}
+
+.card {
+  height: 330px;
+  width: 280px;
+  background-color: #3d3b3b;
+  border-radius: 30px;
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+ 
+}
+
+.card .top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 30px;
+
+}
+
+.top img {
+  height: 40px;
+  width: 40px;
+  border-radius: 50%;
+  border: 1px solid;
+  padding: 2px;
+}
+
+.top button {
+  padding: 30px;
+  border-radius: 50%;
+  border: 1 px solid #e84545
+}
+
+.top button {
+  display: flex;
+  align-items: center;
+  border: 1px solid rgb(131, 227, 131);
+  padding: 4px 8px;
+  font-size: 11px;
+  border-radius: 5px;
+  gap: 2px;
+  background-color: transparent;
+  color: aliceblue
+}
+
+/* .center{
+
+ } */
+.center h3 {
+  font-size: 17px;
+  font-weight: 500px;
+}
+
+.center h3 span {
+  font-size: 10px;
+  font-weight: 500;
+  color: aqua;
+}
+
+.center h2 {
+  font-size: 20px;
+}
+
+.center #tag {
+  display: flex;
+  margin-top: 10px;
+  gap: 5px;
+}
+
+.center #tag h4 {
+  font-size: 12px;
+  background-color: rgb(189, 183, 183);
+  color: rgb(41, 36, 36);
+  font-weight: 500;
+  padding: 3px 6px;
+
+}
+.center #tag h5 {
+  font-size: 12px;
+  background-color: rgb(189, 183, 183);
+  color:  rgb(41, 36, 36)k;
+  font-weight: 500;
+  padding: 3px 6px;
+
+}
+
+.bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-top: 1.5px solid #4f4a4a;
+  padding-top: 14px;
+}
+.bottom button {
+  background-color:whitesmoke;
+  padding: 5px 10px;
+  color: black;
+  border:none;
+  border-radius: 5px;
+  column-width: 600;
+}
+.bottom h3{
+  font-size: 17px;
+}
+.bottom p{
+  font-size: 12px;
+  color:rgb(167, 190, 183)
+}
